@@ -1,0 +1,121 @@
+
+
+/* Latar belakang hijau matcha dengan motif polkadot lembut */
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: rgb(128, 184, 117);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.35) 2px, transparent 2px);
+  background-size: 25px 25px;
+  color: #3b4738;
+  line-height: 1.7;
+  margin: 0;
+  padding: 30px 15px;
+}
+
+/* Kotak utama ala buku diary lucu dengan garis putus-putus pink */
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 30px;
+  border: 4px dashed rgb(211, 128, 197);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+/* Judul dengan font bulat yang gemas */
+h1, h2 {
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 2.2em;
+  color: rgb(211, 128, 197);
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 0px #f7e1f3;
+}
+
+h2 {
+  font-size: 1.6em;
+  background-color: rgb(211, 128, 197);
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 25px;
+  border-radius: 50px;
+  margin-top: 10px;
+  box-shadow: 3px 3px 0px rgb(128, 184, 117);
+}
+
+.judul-tengah {
+  text-align: center;
+}
+
+/* Bingkai foto persegi panjang dengan gaya stiker */
+.bingkai-foto {
+  position: relative;
+  max-width: 480px;
+  margin: 25px auto;
+  background: #f5fbf4;
+  padding: 12px;
+  border-radius: 20px;
+  border: 3px solid rgb(211, 128, 197);
+  box-shadow: 5px 5px 0px rgb(128, 184, 117);
+}
+
+/* Hiasan stiker emoji di pojok foto */
+.stiker-kiri {
+  position: absolute;
+  top: -18px;
+  left: -15px;
+  font-size: 32px;
+  transform: rotate(-15deg);
+}
+
+.stiker-kanan {
+  position: absolute;
+  bottom: -18px;
+  right: -15px;
+  font-size: 32px;
+  transform: rotate(15deg);
+}
+
+/* Foto persegi panjang di tengah */
+.foto-persegi-panjang {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* Kotak teks deskripsi yang lembut */
+.kotak-cerita {
+  background-color: #fbf7fa;
+  padding: 20px 25px;
+  border-radius: 20px;
+  border: 2px solid #f0d3eb;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.05em;
+}
+
+/* Pembatas lucu menggunakan simbol */
+.pembatas-lucu {
+  text-align: center;
+  font-size: 22px;
+  margin: 35px 0;
+  letter-spacing: 8px;
+  color: rgb(211, 128, 197);
+}
+
+/* Footer gemas */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9em;
+  color: rgb(211, 128, 197);
+  font-weight: bold;
+}
